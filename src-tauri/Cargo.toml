@@ -30,3 +30,7 @@ features = ["Win32_System_Console"]
 
 [lints]
 workspace = true
+
+[[bin]]
+name = "Auriga"
+path = "src/main.rs"

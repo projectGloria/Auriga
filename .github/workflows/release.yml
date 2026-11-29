@@ -56,10 +56,10 @@ jobs:
         run: |
           $ErrorActionPreference = 'Stop'
           New-Item -ItemType Directory -Force -Path stage | Out-Null
-          $exe = @("target/release/auriga.exe", "src-tauri/target/release/auriga.exe") |
+          $exe = @("target/release/Auriga.exe", "src-tauri/target/release/Auriga.exe") |
             Where-Object { Test-Path $_ } | Select-Object -First 1
-          if (-not $exe) { throw "Built auriga.exe not found" }
-          Copy-Item $exe stage/auriga.exe -Force
+          if (-not $exe) { throw "Built Auriga.exe not found" }
+          Copy-Item $exe stage/Auriga.exe -Force
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
