@@ -1,0 +1,6 @@
+id = "Auriga"
+name = "Auriga"
+version = "0.1.0"
+main_exe = "auriga.exe"
+icon = "branding/Auriga.ico"
+description = "Windows driver diagnostics and management desktop app"
